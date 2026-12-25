@@ -1,11 +1,11 @@
 {
   "files": {
-    "main.css": "/mohammadHarrisBin/MrHPortfolio2023/static/css/main.11b0f523.css",
-    "main.js": "/mohammadHarrisBin/MrHPortfolio2023/static/js/main.3547dc29.js",
-    "index.html": "/mohammadHarrisBin/MrHPortfolio2023/index.html"
+    "main.css": "/MrHPortfolio2023/static/css/main.fe5d230d.css",
+    "main.js": "/MrHPortfolio2023/static/js/main.ac6281cd.js",
+    "index.html": "/MrHPortfolio2023/index.html"
   },
   "entrypoints": [
-    "static/css/main.11b0f523.css",
-    "static/js/main.3547dc29.js"
+    "static/css/main.fe5d230d.css",
+    "static/js/main.ac6281cd.js"
   ]
 }
