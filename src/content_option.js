@@ -1,18 +1,18 @@
 const logotext = "MrH";
 const meta = {
     title: "Mohammad Harris",
-    description: "I’m Mohammad Harris, currently a student from RP",
+    description: "Mohammad Harris builds web apps and AI tools. Portfolio, projects and contact.",
 };
 
 const introdata = {
-    title: "I’m Mohammad Harris, Student",
+    title: "I’m Mohammad Harris",
     animated: {
-        first: "From Republic Polytechnic",
-        second: "I code websites",
-        third: "I code mobile apps",
+        first: "I build web apps",
+        second: "I build AI tools",
+        third: "I ship side projects",
     },
-    description: "Web Developer & Student",
-    your_img_url: "https://images.unsplash.com/photo-1514790193030-c89d266d5a9d",
+    description: "Web Developer & Builder · Singapore",
+    your_img_url: "https://images.unsplash.com/photo-1514790193030-c89d266d5a9d?auto=format&fit=crop&w=1600&q=70",
 };
 
 const dataabout = {
@@ -71,42 +71,58 @@ const services = [{
     },
 ];
 
-const dataportfolio = [{
-        img: "src/assets/images/project1.PNG",
-        description: "Project Management App - Excid.",
+const asset = (name) => `${process.env.PUBLIC_URL}/portfolio/${name}`;
+
+const dataportfolio = [
+    {
+        img: asset("excid.jpg"),
+        title: "Excid",
+        description: "Project management app with tasks, teams and messaging. Built with React, Firebase and MySQL.",
         link: "https://excid-main-platform-5igw0nhqx-mohammad-harris.vercel.app/home",
+        tags: ["React", "Firebase"],
     },
     {
-        img: "src/assets/images/project1.PNG",
-        description: "LinkedIn Clone - Excid.",
-        link: "https://linkedin-clone-fb0dc.firebaseapp.com/",
+        img: asset("makan-agent.jpg"),
+        title: "MakanAgent SG",
+        description: "Chat your craving and get Singapore dining picks from Qloo Taste AI. Runs with no key in demo mode.",
+        link: "https://mohammadharrisbin.github.io/makan-agent/",
+        tags: ["Vanilla JS", "Qloo API"],
     },
     {
-        img: "src/assets/images/project1.PNG",
-        description: "Outlook Clone - Excid.",
-        link: "https://outlook-56dcf.firebaseapp.com/",
+        img: asset("hawkerlens.jpg"),
+        title: "HawkerLens SG",
+        description: "Hawker food nutrition with calories, macros, allergens and a healthier swap for each dish. Works offline.",
+        link: "https://mohammadharrisbin.github.io/hawkerlens-sg/",
+        tags: ["Vanilla JS", "Offline"],
     },
     {
-        img: "src/assets/images/project1.PNG",     
-        description: "Chrome Extension - CRYPTO SCAM PREVENTER * NOT UPDATED",
-        link: "#",
+        img: asset("akira.jpg"),
+        title: "Akira AI",
+        description: "AI chat assistant landing page and chat workspace with history, themes and suggested tasks.",
+        link: "https://nextjs-three-eta-91.vercel.app/",
+        tags: ["Next.js", "Anthropic"],
     },
     {
-        img: "src/assets/images/project1.PNG",
-        description: "BOSE - Headphone frontend sale",
-        link: "https://figmabuild1-bose.pages.dev/#",
+        img: asset("bose.jpg"),
+        title: "Bose Landing Page",
+        description: "React landing page built from a Figma community design, with a colour picker that swaps the black and silver models.",
+        link: "https://figmabuild1-bose.pages.dev/",
+        tags: ["React", "Figma"],
     },
     {
-        img: "src/assets/images/project1.PNG",
-        description: "Password keeper - basic react",
+        img: asset("padlock.jpg"),
+        title: "PadLock",
+        description: "Plain React password keeper to save, search and load credentials. Data stays in the browser.",
         link: "https://mohammadharrisbin.github.io/PasswordKeeper-React/",
+        tags: ["React"],
     },
     {
-        img: "src/assets/images/project1.PNG",
-        description: "Pokemon API integration With React",
+        img: asset("pokemon.jpg"),
+        title: "Pokemon App",
+        description: "Pokemon explorer that pulls names, sprites, weight and height from the PokeAPI.",
         link: "https://pokemonapp.pages.dev/",
+        tags: ["React", "PokeAPI"],
     },
-   
 ];
 
 const contactConfig = {
