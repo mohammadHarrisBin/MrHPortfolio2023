@@ -98,15 +98,15 @@ const dataportfolio = [
     {
         img: asset("akira.jpg"),
         title: "Akira AI",
-        description: "AI chat assistant landing page and chat workspace with history, themes and suggested tasks.",
-        link: "https://nextjs-three-eta-91.vercel.app/",
+        description: "AI chat assistant landing page and chat workspace with history, themes and suggested tasks. Demo reply mode works with no key; one-click deploy in the repo.",
+        link: "https://github.com/mohammadHarrisBin/nextjs",
         tags: ["Next.js", "Anthropic"],
     },
     {
         img: asset("bose.jpg"),
         title: "Bose Landing Page",
         description: "React landing page built from a Figma community design, with a colour picker that swaps the black and silver models.",
-        link: "https://figmabuild1-bose.pages.dev/",
+        link: "https://mohammadharrisbin.github.io/FigmaBuild1_Bose/",
         tags: ["React", "Figma"],
     },
     {
